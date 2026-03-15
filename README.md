@@ -4,8 +4,6 @@ Classic Snake, rebuilt as a clean browser game with a compact responsive layout,
 
 ![Snake desktop screenshot](./assets/screenshots/snake-desktop.png)
 
-![Snake compact/mobile screenshot](./assets/screenshots/snake-mobile.png)
-
 ## What is included
 
 - Grid-based Snake gameplay
